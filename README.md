@@ -6,7 +6,7 @@ Este proyecto contiene la implementación de cuatro algoritmos fundamentales en 
 
 ---
 
-## 🎯 Objetivos de la actividad
+## Objetivos de la actividad
 - Comprender e implementar algoritmos básicos en Kotlin.  
 - Aplicar conceptos de **matemática discreta** y **estructuras de datos** en código.  
 - Probar el correcto funcionamiento de los algoritmos mediante ejemplos prácticos.  
@@ -14,14 +14,14 @@ Este proyecto contiene la implementación de cuatro algoritmos fundamentales en 
 
 ---
 
-## ⚙️ Algoritmos implementados
+## Algoritmos implementados
 
 ### 1. Verificar si un número es primo
 **Función:** `esPrimo(n: Int): Boolean`  
 - Determina si un número entero es primo.  
 - Recorre desde 2 hasta la raíz cuadrada del número para verificar si tiene divisores.  
 
-✅ **Ejemplo esperado:**  
+**Ejemplo esperado:**  
 ```text
 31 es primo? true
 ```
@@ -33,7 +33,7 @@ Este proyecto contiene la implementación de cuatro algoritmos fundamentales en 
 - Implementado de manera recursiva.  
 - Si `b = 0`, el resultado es `a`. De lo contrario, se llama a la función con los parámetros `(b, a % b)`.  
 
-✅ **Ejemplo esperado:**  
+**Ejemplo esperado:**  
 ```text
 MCD de 56 y 98 es: 14
 ```
@@ -46,7 +46,7 @@ MCD de 56 y 98 es: 14
 - Caso base: `n <= 1` retorna `1`.  
 - Caso recursivo: `n * factorial(n - 1)`.  
 
-✅ **Ejemplo esperado:**  
+**Ejemplo esperado:**  
 ```text
 Factorial de 8 es: 40320
 ```
@@ -59,14 +59,14 @@ Factorial de 8 es: 40320
 - Recorre los nodos de un grafo de forma LIFO (último en entrar, primero en salir).  
 - Los vecinos se agregan en orden inverso para mantener la lógica de pila.  
 
-✅ **Ejemplo esperado:**  
+**Ejemplo esperado:**  
 ```text
 DFS desde el nodo 1: [1, 2, 4, 5, 6, 3]
 ```
 
 ---
 
-## 📌 Resultados esperados al ejecutar `main()`
+## Resultados esperados al ejecutar `main()`
 
 ```text
 31 es primo? true
@@ -77,7 +77,7 @@ DFS desde el nodo 1: [1, 2, 4, 5, 6, 3]
 
 ---
 
-## 🚀 Cómo ejecutar
+## Cómo ejecutar
 1. Guardar el archivo con el nombre `actividad_algoritmos.kt`.  
 2. Compilar y ejecutar en un entorno de Kotlin, por ejemplo:  
    - [Kotlin Playground](https://play.kotlinlang.org/)  
